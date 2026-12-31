@@ -6,6 +6,10 @@
 
 ## O CRM
 
+![Painel do CRM com clientes fictícios](prints/1-crm.png)
+
+*Clientes e valores do print são fictícios.*
+
 - **Clientes**: dados, oportunidades, projetos, tarefas e histórico numa página só
 - **Oportunidades** em funil, com valor, próxima ação e prazo
 - **Projetos e tarefas** com prioridade e aviso de atraso
